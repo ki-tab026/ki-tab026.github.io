@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kitab026.faraidh",
+        "sha256_cert_fingerprints": ["9F:0B:27:CF:3E:49:B8:98:2A:3D:E4:68:A1:47:9E:5F:60:FD:7E:94:87:DC:1B:D4:1B:1E:1A:F7:35:B2:4D:8C"]
+      }
+    }]
